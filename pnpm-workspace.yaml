@@ -2,3 +2,4 @@ onlyBuiltDependencies:
   - supabase
 
 trustPolicy: no-downgrade
+trustLockfile: true
