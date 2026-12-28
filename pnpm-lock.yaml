@@ -5022,7 +5022,7 @@ packages:
     resolution: {integrity: sha512-f2jhpN4Eccy0/Uz9csxh3Nu6q4ErKxf0XIsasomfOihuSUa3/xw6w8dnOtCDgEItQFJG8KyXPzQXzcODDrrbOg==}
 
   fast-xml-parser@5.2.5:
-    resolution: {integrity: sha512-pfX9uG9Ki0yekDHx2SiuRIyFdyAr1kMIMitPvb0YBo8SUfKvia7w7FIyd/l6av85pFYRhZscS75MwMnbvY+hcQ==}
+    resolution: {integrity: sha512-e8HsBKnbYzKdmmrJrt7RyXAgRe+jBdv1KSr1FjgvV7Hga8cGVlNlfgxHSnKfClMwYdyWsJ4NzQ0vBVqujnI0dA==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/5.2.5/0ea65b3e-3082-41bd-afc9-b2b02fc732aa/66ab43a3-7f62-4fcb-bd27-330b23591c44/fast-xml-parser-5.2.5.tgz}
     hasBin: true
 
   fast-xml-parser@5.5.10:
@@ -6737,7 +6737,7 @@ packages:
     resolution: {integrity: sha512-TwEZ+X+yCJmYfL7TPUOcvBZ4QfoT5YenQiJuX//0th53DE6w0xxLEtfK3iyryQFddXuvkIk51EEgrJQ0WJkOmQ==}
 
   protobufjs@7.5.4:
-    resolution: {integrity: sha512-CvexbZtbov6jW2eXAvLukXjXUW1TzFaivC46BpWc/3BpcCysb5Vffu+B3XHMm8lVEuy2Mm4XGex8hBSg1yapPg==}
+    resolution: {integrity: sha512-Yw6GbsU1wt8n7ivOY3tTDNqb9orn5XdcTY7er3p4OQK/R9BFS6bXUeMw1EJiLe+zO7iTb1xoWV9ZsnhHVYurkw==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.5.4/258a257b-d19d-4454-b07a-8b31461191b2/d0ee4929-7c37-4be0-831d-682893a0ce85/protobufjs-7.5.4.tgz}
     engines: {node: '>=12.0.0'}
 
   proxy-from-env@1.1.0:
@@ -7121,7 +7121,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.3:
-    resolution: {integrity: sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==}
+    resolution: {integrity: sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.3/b26ffb7d-a46a-468e-88fa-92cca5ea55b4/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz}
     engines: {node: '>= 0.4'}
 
   should-equal@2.0.0:
@@ -7401,7 +7401,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@7.5.1:
-    resolution: {integrity: sha512-nlGpxf+hv0v7GkWBK2V9spgactGOp0qvfWRxUMjqHyzrt3SgwE48DIv/FhqPHJYLHpgW1opq3nERbz5Anq7n1g==}
+    resolution: {integrity: sha512-aXYvRYg9sJT3peXevVx4n/iyh/C303tQd9FhvN30QEMxYQ3IR/XQfc94UGaGWjmBXmHmTCX1u6WsNA2HYoexLg==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.1/c3c79041-bc34-4cc6-97c5-1dfbeb596ee9/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz}
     engines: {node: '>=18'}
 
   terser-webpack-plugin@5.3.14:
